@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-image">
+        <img src="./assets/background.png" alt="">
+    </div>
+
+    <div class="container">
+        <div class="card">
+            <div class="login-card">
+                <div class="logo-section">
+                    <p class="logo-text">Your logo</p>
+                    <h1 class="login-heading">Login</h1>
+                </div>
+
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input type="email" id="email" class="form-input" placeholder="username@gmail.com" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password" class="form-label">Password</label>
+                        <div class="password-wrapper">
+                            <input type="password" id="password" class="form-input password-input"
+                                placeholder="Password" required />
+                            <button type="button" class="password-toggle" id="passwordToggle">
+                                <svg class="icon-eye" fill="none" viewBox="0 0 16 16">
+                                    <g>
+                                        <path
+                                            d="M11.1956 9.06667C11.3232 8.72559 11.3879 8.36419 11.3867 8.00001C11.3867 7.19139 11.0654 6.41589 10.4937 5.84412C9.92189 5.27234 9.1464 4.95112 8.33778 4.95112C7.97809 4.95154 7.62136 5.01626 7.28445 5.14223L8 5.88001C8.10878 5.8626 8.21874 5.85369 8.32889 5.85334C8.90064 5.85215 9.44964 6.07722 9.856 6.47943C10.2624 6.88163 10.4931 7.42828 10.4978 8.00001C10.4974 8.11016 10.4885 8.22012 10.4711 8.3289L11.1956 9.06667Z"
+                                            fill="#BFBFBF" />
+                                        <path
+                                            d="M15.24 7.79112C13.7422 5.02223 11.1156 3.34667 8.20889 3.34667C7.41749 3.34853 6.6314 3.47605 5.88 3.72445L6.59555 4.44445C7.1226 4.30824 7.66453 4.23807 8.20889 4.23556C10.7111 4.23556 12.9867 5.63112 14.3422 7.98223C13.845 8.8545 13.1858 9.62382 12.4 10.2489L13.0311 10.88C13.9405 10.1464 14.6957 9.24009 15.2533 8.21334L15.3689 8.00001L15.24 7.79112Z"
+                                            fill="#BFBFBF" />
+                                        <path
+                                            d="M2.16443 2.5689L4.14665 4.55112C2.89373 5.35783 1.86972 6.47368 1.17332 7.79112L1.05776 8.00001L1.17332 8.21334C2.6711 10.9822 5.29776 12.6578 8.20443 12.6578C9.33894 12.6576 10.4587 12.4008 11.48 11.9067L13.7022 14.1289L14.48 13.4622L2.92443 1.90667L2.16443 2.5689ZM6.49776 6.90223L9.45332 9.85778C9.11937 10.0645 8.73494 10.1752 8.34221 10.1778C8.05684 10.1778 7.77429 10.1214 7.51082 10.0118C7.24734 9.90215 7.00814 9.74153 6.80698 9.53913C6.60582 9.33672 6.44667 9.09654 6.33868 8.8324C6.23069 8.56825 6.17601 8.28536 6.17776 8.00001C6.18277 7.61181 6.2934 7.23231 6.49776 6.90223V6.90223ZM5.85332 6.25778C5.43751 6.84418 5.24262 7.5588 5.30315 8.27511C5.36368 8.99142 5.67572 9.6632 6.18403 10.1715C6.69234 10.6798 7.36413 10.9919 8.08043 11.0524C8.79674 11.1129 9.51136 10.918 10.0978 10.5022L10.8089 11.2133C9.98566 11.5652 9.09969 11.7466 8.20443 11.7467C5.70221 11.7467 3.42665 10.3511 2.0711 8.00001C2.72163 6.8481 3.65853 5.88365 4.7911 5.20001L5.85332 6.25778Z"
+                                            fill="#BFBFBF" />
+                                    </g>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="forgot-password">
+                        <a href="#" class="forgot-link">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="signin-button">Sign in</button>
+                </form>
+
+                <div class="divider">
+                    <span class="divider-text">Or Continue With</span>
+                </div>
+
+                   <div class="social-media">
+                <a href="#" class="social-icon"><i class="fab fa-google"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+
+                <!-- Register Link -->
+                <p class="register-text">
+                    <span>Don't have an account yet? </span>
+                    <a href="#" class="register-link">Register for free</a>
+                </p>
+            </div>
+
+            <!-- Right side - 3D Character Illustration -->
+            <div class="illustration">
+                <img src="./assets/pangwing.png" alt="3D Character Illustration">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Password toggle functionality
+        const passwordToggle = document.getElementById('passwordToggle');
+        const passwordInput = document.getElementById('password');
+
+        passwordToggle.addEventListener('click', function () {
+            const type = passwordInput.getAttribute('type') === 'password' ? 'text' : 'password';
+            passwordInput.setAttribute('type', type);
+        });
+
+        // Form submission
+        const loginForm = document.getElementById('loginForm');
+        loginForm.addEventListener('submit', function (e) {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            console.log('Login attempt:', { email, password });
+            alert('Login functionality would be implemented here');
+        });
+    </script>
+</body>
+
+</html>

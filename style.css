@@ -1,0 +1,319 @@
+/* ------------------ RESET ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ------------------ VARIABLES ------------------ */
+:root {
+  --bg-main: #FEE7D6;
+  --accent: #f25019;
+  --accent-dark: #d94516;
+  --text-dark: #333;
+  --muted: #bfbfbf;
+  --link: #ae4700;
+  --white: #ffffff;
+}
+
+/* ------------------ BODY ------------------ */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  background: #FFD1B0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+/* ------------------ BACKGROUND IMAGE ------------------ */
+.background-image {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.background-image img {
+
+  object-fit: cover;
+}
+
+/* ------------------ CONTAINER ------------------ */
+.container {
+  width: 100%;
+  max-width: 1100px;
+  position: relative;
+  z-index: 10;
+}
+
+/* ------------------ CARD LAYOUT ------------------ */
+.card {
+  background: linear-gradient(135deg, #FEDCC5 100%, #FEDDC6 100%);
+  border-radius: 24px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 24px;
+}
+
+/* ------------------ LOGIN CARD ------------------ */
+.login-card {
+  width: 100%;
+  max-width: 450px;
+  background: var(--bg-main);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 32px 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* ------------------ HEADER ------------------ */
+.logo-section {
+  margin-bottom: 24px;
+}
+
+.logo-text {
+  color: var(--accent);
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.login-heading {
+  font-size: 36px;
+  color: var(--text-dark);
+  font-weight: 700;
+}
+
+/* ------------------ FORM ------------------ */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-label {
+  display: block;
+  font-size: 13px;
+  color: var(--text-dark);
+  margin-bottom: 6px;
+}
+
+.form-input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-input::placeholder {
+  color: var(--muted);
+}
+
+.form-input:focus {
+  box-shadow: 0 0 0 3px rgba(242, 80, 25, 0.35);
+}
+
+/* ------------------ PASSWORD ------------------ */
+.password-wrapper {
+  position: relative;
+}
+
+.password-input {
+  padding-right: 44px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* ------------------ FORGOT PASSWORD ------------------ */
+.forgot-password {
+  text-align: right;
+  margin-bottom: 18px;
+}
+
+.forgot-link {
+  font-size: 13px;
+  color: var(--link);
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+/* ------------------ BUTTON ------------------ */
+.signin-button {
+  width: 100%;
+  height: 46px;
+  background: var(--accent);
+  color: var(--white);
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signin-button:hover {
+  background: var(--accent-dark);
+}
+
+/* ------------------ DIVIDER ------------------ */
+.divider {
+  position: relative;
+  margin: 24px 0;
+  text-align: center;
+}
+
+.divider::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background: #ddd;
+}
+
+.divider-text {
+  position: relative;
+  background: var(--bg-main);
+  padding: 0 12px;
+  font-size: 13px;
+}
+
+/* ------------------ SOCIAL MEDIA ------------------ */
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+  flex-wrap: wrap;
+}
+
+.social-icon {
+  height: 42px;
+  width: 42px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 1.3rem;
+  transition: 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-4px) scale(1.1);
+}
+
+/* ------------------ REGISTER ------------------ */
+.register-text {
+  text-align: center;
+  font-size: 13px;
+}
+
+.register-link {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ------------------ ILLUSTRATION ------------------ */
+.illustration {
+  display: none;
+  max-width: 420px;
+}
+
+.illustration img {
+  width: 100%;
+}
+
+/* ===================== RESPONSIVE ===================== */
+
+/* -------- Mobile -------- */
+@media (max-width: 480px) {
+  .background-image {
+    display: none;
+  }
+
+  .card {
+    flex-direction: column;
+    padding: 0;
+    background: none;
+  }
+
+  .login-card {
+    padding: 24px 18px;
+  }
+
+  .login-heading {
+    font-size: 28px;
+  }
+
+  .social-icon {
+    height: 44px;
+    width: 44px;
+  }
+}
+
+/* -------- Tablet / iPad -------- */
+@media (min-width: 481px) and (max-width: 1023px) {
+  .background-image {
+    opacity: 0.4;
+  }
+
+  .card {
+    padding: 28px;
+  }
+
+  .login-heading {
+    font-size: 34px;
+  }
+
+  .illustration {
+    display: block;
+    max-width: 280px;
+  }
+}
+
+/* -------- Desktop -------- */
+@media (min-width: 1024px) {
+  .card {
+    padding: 40px;
+  }
+
+  .login-card {
+    padding: 40px;
+  }
+
+  .login-heading {
+    font-size: 42px;
+  }
+
+  .illustration {
+    display: block;
+  }
+}
